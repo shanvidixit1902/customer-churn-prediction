@@ -30,5 +30,8 @@ if predict_button :
     prediction = model.predict(x_arr)[0]
     predicted = "Churn." if prediction==1 else "Won't Churn."
     st.write("Prediction : ", predicted)
+
+    if predicted == "Not Churn." :
+        st.balloons()
 else : 
     st.write("Please give required input!")
