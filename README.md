@@ -1,4 +1,4 @@
-# Customer Churn Prediction
+## Customer Churn Prediction Model
 
 An end-to-end machine learning pipeline for predicting telecom customer churn—covering exploratory data analysis (EDA), data visualization, feature engineering, model training (**Support Vector Classifier**), and an interactive **Streamlit** web application for real-time predictions.
 
