@@ -73,7 +73,8 @@ pip install streamlit scikit-learn pandas numpy matplotlib seaborn joblib
 streamlit run app.py
 ```
 
-The application will open automatically in your browser (typically at `http://localhost:8501`).
+The application will open automatically in your browser.
+
 
 #### 4. Explore the notebook
 
