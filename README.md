@@ -101,8 +101,3 @@ jupyter notebook master.ipynb
 - Deploy the app publicly on Streamlit Community Cloud.
 - Experiment with ensemble models (e.g., Random Forest, XGBoost) and hyperparameter tuning to compare against the SVC baseline.
 
----
-
-### Contributing
-
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/shanvidixit1902/customer-churn-prediction/issues) or submit a pull request.
